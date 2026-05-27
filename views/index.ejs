@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Blogs</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>All Blogs</h1>
+
+<a href="/blogs/new">Create New Blog</a>
+
+<% blogs.forEach(blog => { %>
+
+<div class="card">
+
+    <h2><%= blog.title %></h2>
+
+    <img src="<%= blog.image %>" width="300">
+
+    <p>
+        <%= blog.content.substring(0, 100) %>...
+    </p>
+
+    <a href="/blogs/<%= blog._id %>">Read More</a>
+
+</div>
+
+<% }) %>
+
+</body>
+</html>

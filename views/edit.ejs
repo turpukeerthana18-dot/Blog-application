@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Blog</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>Edit Blog</h1>
+
+<form action="/blogs/<%= blog._id %>?_method=PUT" method="POST">
+
+    <input 
+        type="text"
+        name="title"
+        value="<%= blog.title %>"
+    >
+
+    <input
+        type="text"
+        name="image"
+        value="<%= blog.image %>"
+    >
+
+    <textarea name="content"><%= blog.content %></textarea>
+
+    <button>Update Blog</button>
+
+</form>
+
+</body>
+</html>
